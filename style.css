@@ -1,0 +1,27 @@
+body {
+    background-color: lightgreen;
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container {
+    background-color: #fff;
+    font-family: sans-serif;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px black;
+}
+#date {
+    padding: 1.5vh;
+    border-radius: 10px;
+}
+#calculate {
+    background-color: purple;
+    color: white;
+    padding: 7px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin: 10px 5px;
+}
